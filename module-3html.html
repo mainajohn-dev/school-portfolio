@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module 3 - John Maina</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa;
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            z-index: 1000;
+            padding: 1rem 0;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2c3e50;
+            letter-spacing: -0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #555;
+            font-weight: 500;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: #3498db;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #3498db;
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .module-header {
+            min-height: 50vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            color: white;
+            text-align: center;
+            padding: 8rem 2rem 4rem;
+            margin-top: 0;
+        }
+
+        .module-header h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .module-header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .content {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .section {
+            background: white;
+            border-radius: 16px;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+
+        .section h2 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .section p, .section ul {
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .section ul {
+            margin-left: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .section li {
+            margin-bottom: 0.5rem;
+        }
+
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.8rem 1.5rem;
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            margin-bottom: 2rem;
+            transition: transform 0.3s;
+        }
+
+        .back-btn:hover {
+            transform: translateX(-5px);
+        }
+
+        .tag {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            color: white;
+            margin-right: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 8px;
+            background: #eee;
+            border-radius: 4px;
+            margin-top: 1rem;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #4facfe, #00f2fe);
+            border-radius: 4px;
+            width: 60%;
+        }
+
+        footer {
+            background: #1a252f;
+            color: rgba(255,255,255,0.6);
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .module-header h1 { font-size: 2rem; }
+            .nav-links { gap: 1rem; font-size: 0.9rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo">John Maina</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#modules">Modules</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="module-header">
+        <div>
+            <h1>🎨 Module 3</h1>
+            <p>Creative thinking, analysis, and innovative approaches to complex problems.</p>
+            <div style="margin-top: 1.5rem;">
+                <span class="tag">Creative</span>
+                <span class="tag">Analysis</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="content">
+        <a href="index.html" class="back-btn">← Back to Portfolio</a>
+
+        <div class="section">
+            <h2>🎯 Learning Objectives</h2>
+            <p>This module focused on creative and analytical development:</p>
+            <ul>
+                <li>Developing creative thinking and innovation skills</li>
+                <li>Learning analytical frameworks and methodologies</li>
+                <li>Exploring design thinking and problem-solving</li>
+                <li>Building presentation and communication abilities</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>📚 Topics Covered</h2>
+            <p>Creative and analytical topics explored:</p>
+            <ul>
+                <li>Design principles and creative processes</li>
+                <li>Research methods and data analysis</li>
+                <li>Critical thinking and evaluation techniques</li>
+                <li>Presentation skills and visual communication</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>💼 Projects & Assignments</h2>
+            <p>Creative and analytical work completed:</p>
+            <ul>
+                <li><strong>Creative Project:</strong> Description of your creative assignment</li>
+                <li><strong>Research Report:</strong> Description of your analytical work</li>
+                <li><strong>Presentation:</strong> Description of your presentation deliverable</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>📊 Progress</h2>
+            <p>Module completion and performance overview.</p>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+            <p style="margin-top: 0.5rem; font-size: 0.9rem; color: #00f2fe; font-weight: 600;">60% Complete</p>
+        </div>
+
+        <div class="section">
+            <h2>🌟 Key Takeaways</h2>
+            <p>Creative and analytical growth achieved:</p>
+            <ul>
+                <li>Enhanced creative thinking and innovation abilities</li>
+                <li>Improved research and analytical skills</li>
+                <li>Developed confidence in presenting ideas</li>
+                <li>Learned to approach problems from multiple angles</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <p> 2026 John Maina. Created for School Project.</p>
+    </footer>
+
+</body>
+</html>
